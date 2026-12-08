@@ -1,3 +1,5 @@
+<a href="https://app.toughtongueai.com/collections/6ae9df2524bf67e8b0108029/?utm_source=github&utm_medium=banner&utm_campaign=fde-interview-handbook"><img src="assets/banner.png" alt="FDE Interview Handbook: question bank, interview loop, videos and AI mock interviews" width="100%"></a>
+
 # FDE Interview Handbook
 
 **A free, practical guide to Forward Deployed Engineer interviews: the loop, 185 practice questions, core guides, reusable templates, and live AI mock interviews to practice out loud.**
