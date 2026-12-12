@@ -119,6 +119,7 @@ Each day links a video, a guide or question set in this repo, and a live mock or
 
 ## 📖 Further reading
 
+- [Crack FDE Interview](https://www.crackfdeinterview.com/): the companion site, with a searchable question bank, a guide to each round and company loop write-ups
 - [Forward Deployed Engineer interview hub](https://www.toughtongueai.com/forward-deployed-engineer-interview/)
 - [FDE interview prep guide](https://www.toughtongueai.com/blog/forward-deployed-engineer-interview-prep)
 - [FDE mock interviews](https://www.toughtongueai.com/blog/forward-deployed-engineer-mock-interviews)
